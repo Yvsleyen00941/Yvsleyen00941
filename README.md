@@ -11,8 +11,9 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **[Veil](https://github.com/Yvsleyen00941/Veil)** | macOS 26+ | Focus app: the whole screen freezes over, except the one or two apps you're working in. | Swift · AppKit · SwiftUI · Core Image | `brew install --cask Yvsleyen00941/tap/veil` |
 | **[Tape](https://github.com/Yvsleyen00941/Tape)** | macOS 26+ | Stock ticker in the empty corner beside the Dock: one listing at a time, in its logo's colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/tape` |
+| **[Needle](https://github.com/Yvsleyen00941/Needle)** | macOS 26+ | What's playing, in the empty corner beside the Dock: the cover, with the title in its colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/needle` |
 | **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)** | macOS · iPadOS · iOS | Unified modular heads-up display consolidating Calendar, Music, Notion, and Mail into a single productivity hub. | Swift · SwiftUI · AppKit | `brew install --cask Yvsleyen00941/tap/cockpit` |
-| **[Rime](https://github.com/Yvsleyen00941/Rime)** | macOS 14+ | Distraction-free PDF reader where everything outside the active page freezes into frosted ice. | AppKit · PDFKit · Core Image | `brew install --cask Yvsleyen00941/tap/rime` |
+| **[Rime](https://github.com/Yvsleyen00941/Rime)** | macOS 27+ | Distraction-free PDF reader where everything outside the active page freezes into frosted ice. | AppKit · PDFKit · Core Image | `brew install --cask Yvsleyen00941/tap/rime` |
 | **[Waybill](https://github.com/Yvsleyen00941/Waybill)** | iPadOS · iOS | Tactile 3D logistics idle diorama game featuring real-time physics dispatch and procedural routing. | RealityKit · SwiftUI · ARKit | Clone & Build |
 
 ---
@@ -21,6 +22,15 @@
 
 - 🖥️ **[Building Cockpit: A Zero-Cloud macOS & iPad Productivity HUD](https://yorben.me/articles/building-cockpit-macos-hud.html)** — Peer-to-peer `Network.framework` sockets, menu-bar daemons, and SwiftUI architecture.
 - 🚂 **[Simulating 3D Logistics Dioramas on iPadOS with RealityKit](https://yorben.me/articles/simulating-3d-logistics-dioramas-realitykit.html)** — Procedural logistics simulation, Metal rendering, and mathematical progression modeling.
+
+---
+
+### 📚 Short Mac Guides
+
+- [How to dim or hide background windows on a Mac](https://yorben.me/guides/dim-background-windows-mac/)
+- [How to get a stock ticker on your Mac desktop](https://yorben.me/guides/stock-ticker-mac-desktop/)
+- [How to see what's playing on your Mac](https://yorben.me/guides/now-playing-mac-desktop/)
+- [How to read PDFs without distractions](https://yorben.me/guides/distraction-free-pdf-reader-mac/)
 
 ---
 
