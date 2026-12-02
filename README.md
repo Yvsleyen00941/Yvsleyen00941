@@ -9,6 +9,7 @@
 
 | Project | Platform | Description | Architecture | Install |
 | :--- | :--- | :--- | :--- | :--- |
+| **[Veil](https://github.com/Yvsleyen00941/Veil)** | macOS 26+ | Focus app: the whole screen freezes over, except the one or two apps you're working in. | Swift · AppKit · SwiftUI · Core Image | `brew install --cask Yvsleyen00941/tap/veil` |
 | **[Tape](https://github.com/Yvsleyen00941/Tape)** | macOS 26+ | Stock ticker in the empty corner beside the Dock: one listing at a time, in its logo's colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/tape` |
 | **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)** | macOS · iPadOS · iOS | Unified modular heads-up display consolidating Calendar, Music, Notion, and Mail into a single productivity hub. | Swift · SwiftUI · AppKit | `brew install --cask Yvsleyen00941/tap/cockpit` |
 | **[Rime](https://github.com/Yvsleyen00941/Rime)** | macOS 14+ | Distraction-free PDF reader where everything outside the active page freezes into frosted ice. | AppKit · PDFKit · Core Image | `brew install --cask Yvsleyen00941/tap/rime` |
