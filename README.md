@@ -9,6 +9,7 @@
 
 | Project | Platform | Description | Architecture | Install |
 | :--- | :--- | :--- | :--- | :--- |
+| **[Frostline](https://github.com/Yvsleyen00941/Frostline)** | macOS · Windows | Snow piles up on your windows, and a little red plow comes by to clear it. | Electron · WebGL2 · koffi | `brew install --cask Yvsleyen00941/tap/frostline` |
 | **[Veil](https://github.com/Yvsleyen00941/Veil)** | macOS 26+ | Focus app: the whole screen freezes over, except the one or two apps you're working in. | Swift · AppKit · SwiftUI · Core Image | `brew install --cask Yvsleyen00941/tap/veil` |
 | **[Tape](https://github.com/Yvsleyen00941/Tape)** | macOS 26+ | Stock ticker in the empty corner beside the Dock: one listing at a time, in its logo's colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/tape` |
 | **[Needle](https://github.com/Yvsleyen00941/Needle)** | macOS 26+ | What's playing, in the empty corner beside the Dock: the cover, with the title in its colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/needle` |
@@ -36,8 +37,8 @@
 
 ### 🛠️ Core Toolkit
 
-- **Languages:** Swift, Objective-C, TypeScript, SQL, Python
-- **Frameworks:** SwiftUI, AppKit, RealityKit, Combine, CoreAnimation
+- **Languages:** Swift, Objective-C, TypeScript, JavaScript, GLSL, SQL, Python
+- **Frameworks:** SwiftUI, AppKit, RealityKit, Combine, CoreAnimation, Electron, WebGL2
 - **Tools & Ecosystem:** Homebrew, XcodeGen, Git, Cloudflare, GitHub Actions
 
 ---
