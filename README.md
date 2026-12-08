@@ -10,6 +10,8 @@
 | Project | Platform | Description | Architecture | Install |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Frostline](https://github.com/Yvsleyen00941/Frostline)** | macOS · Windows | Snow piles up on your windows, and a little red plow comes by to clear it. | Electron · WebGL2 · koffi | `brew install --cask Yvsleyen00941/tap/frostline` |
+| **[Hup](https://github.com/Yvsleyen00941/Hup)** | macOS · Windows | Study buddy: open TikTok or Shorts while you study and a little guy smashes the tab shut. | Electron · koffi | `brew install --cask Yvsleyen00941/tap/hup` |
+| **[Snow for websites](https://github.com/Yvsleyen00941/frostline-snow)** | Any website | Frostline's snow on your site: it piles up on headings and buttons, and a tiny plow clears it. | Vanilla JS · Canvas 2D | One `<script>` tag: [yorben.me/snow](https://yorben.me/snow/) |
 | **[Veil](https://github.com/Yvsleyen00941/Veil)** | macOS 26+ | Focus app: the whole screen freezes over, except the one or two apps you're working in. | Swift · AppKit · SwiftUI · Core Image | `brew install --cask Yvsleyen00941/tap/veil` |
 | **[Tape](https://github.com/Yvsleyen00941/Tape)** | macOS 26+ | Stock ticker in the empty corner beside the Dock: one listing at a time, in its logo's colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/tape` |
 | **[Needle](https://github.com/Yvsleyen00941/Needle)** | macOS 26+ | What's playing, in the empty corner beside the Dock: the cover, with the title in its colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/needle` |
@@ -26,12 +28,17 @@
 
 ---
 
-### 📚 Short Mac Guides
+### 📚 Short Guides
 
 - [How to dim or hide background windows on a Mac](https://yorben.me/guides/dim-background-windows-mac/)
 - [How to get a stock ticker on your Mac desktop](https://yorben.me/guides/stock-ticker-mac-desktop/)
 - [How to see what's playing on your Mac](https://yorben.me/guides/now-playing-mac-desktop/)
 - [How to read PDFs without distractions](https://yorben.me/guides/distraction-free-pdf-reader-mac/)
+- [How to make it snow on your Mac desktop](https://yorben.me/guides/snow-on-mac-desktop/)
+- [How to make it snow on your Windows desktop](https://yorben.me/guides/snow-on-windows-desktop/)
+- [How to stop doomscrolling while you study](https://yorben.me/guides/stop-doomscrolling-while-studying/)
+- [How to add a snow effect to a WordPress site](https://yorben.me/guides/snow-effect-wordpress/)
+- [How to add falling snow to a Shopify store](https://yorben.me/guides/snow-effect-shopify/)
 
 ---
 
