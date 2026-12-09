@@ -36,9 +36,12 @@
 - [How to read PDFs without distractions](https://yorben.me/guides/distraction-free-pdf-reader-mac/)
 - [How to make it snow on your Mac desktop](https://yorben.me/guides/snow-on-mac-desktop/)
 - [How to make it snow on your Windows desktop](https://yorben.me/guides/snow-on-windows-desktop/)
+- [How to make your desktop look like Christmas](https://yorben.me/guides/christmas-desktop/)
 - [How to stop doomscrolling while you study](https://yorben.me/guides/stop-doomscrolling-while-studying/)
+- [How to block TikTok on your laptop](https://yorben.me/guides/block-tiktok-on-laptop/)
 - [How to add a snow effect to a WordPress site](https://yorben.me/guides/snow-effect-wordpress/)
 - [How to add falling snow to a Shopify store](https://yorben.me/guides/snow-effect-shopify/)
+- [Let it snow: falling snow on your screen, in the browser](https://yorben.me/let-it-snow/)
 
 ---
 
