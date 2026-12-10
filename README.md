@@ -41,7 +41,10 @@
 - [How to block TikTok on your laptop](https://yorben.me/guides/block-tiktok-on-laptop/)
 - [How to add a snow effect to a WordPress site](https://yorben.me/guides/snow-effect-wordpress/)
 - [How to add falling snow to a Shopify store](https://yorben.me/guides/snow-effect-shopify/)
-- [Let it snow: falling snow on your screen, in the browser](https://yorben.me/let-it-snow/)
+- [Free animated snow wallpaper for Windows and Mac](https://yorben.me/guides/animated-snow-wallpaper/)
+- [Xsnow for Windows and Mac: snow that lands on your windows](https://yorben.me/guides/xsnow-windows-mac/)
+- [Free Christmas folder icons for Windows 11 and Mac](https://yorben.me/guides/christmas-folder-icons/)
+- [Let it snow: falling snow on your screen, in the browser, or send it as a card](https://yorben.me/let-it-snow/)
 
 ---
 
