@@ -45,6 +45,7 @@
 - [Xsnow for Windows and Mac: snow that lands on your windows](https://yorben.me/guides/xsnow-windows-mac/)
 - [Free Christmas folder icons for Windows 11 and Mac](https://yorben.me/guides/christmas-folder-icons/)
 - [Let it snow: falling snow on your screen, in the browser, or send it as a card](https://yorben.me/let-it-snow/)
+- [Send a free animated Christmas e-card with falling snow](https://yorben.me/guides/free-christmas-ecard/)
 
 ---
 
