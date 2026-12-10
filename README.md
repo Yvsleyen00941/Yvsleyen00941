@@ -39,6 +39,7 @@
 - [How to make your desktop look like Christmas](https://yorben.me/guides/christmas-desktop/)
 - [How to stop doomscrolling while you study](https://yorben.me/guides/stop-doomscrolling-while-studying/)
 - [How to block TikTok on your laptop](https://yorben.me/guides/block-tiktok-on-laptop/)
+- [How to block YouTube Shorts on your laptop (and keep YouTube)](https://yorben.me/guides/block-youtube-shorts/)
 - [How to add a snow effect to a WordPress site](https://yorben.me/guides/snow-effect-wordpress/)
 - [How to add falling snow to a Shopify store](https://yorben.me/guides/snow-effect-shopify/)
 - [Free animated snow wallpaper for Windows and Mac](https://yorben.me/guides/animated-snow-wallpaper/)
