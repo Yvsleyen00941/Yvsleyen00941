@@ -51,6 +51,7 @@
 - [How to make it snow on your Chromebook](https://yorben.me/guides/snow-on-chromebook/)
 - [Let it snow: falling snow on your screen, in the browser, or send it as a card](https://yorben.me/let-it-snow/)
 - [Send a free animated Christmas e-card with falling snow](https://yorben.me/guides/free-christmas-ecard/)
+- [A free “Merry Christmas” screen for a classroom or office TV](https://yorben.me/guides/merry-christmas-screensaver/)
 
 ---
 
