@@ -48,6 +48,7 @@
 - [Free Christmas folder icons for Windows 11 and Mac](https://yorben.me/guides/christmas-folder-icons/)
 - [A free falling snow overlay for OBS and Streamlabs](https://yorben.me/guides/snow-overlay-obs/)
 - [Google’s “Let it snow” trick is gone. Here’s how to get the snow back](https://yorben.me/guides/google-let-it-snow/)
+- [How to make it snow on your Chromebook](https://yorben.me/guides/snow-on-chromebook/)
 - [Let it snow: falling snow on your screen, in the browser, or send it as a card](https://yorben.me/let-it-snow/)
 - [Send a free animated Christmas e-card with falling snow](https://yorben.me/guides/free-christmas-ecard/)
 
