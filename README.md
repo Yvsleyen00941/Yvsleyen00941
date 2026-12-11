@@ -52,6 +52,7 @@
 - [Let it snow: falling snow on your screen, in the browser, or send it as a card](https://yorben.me/let-it-snow/)
 - [Send a free animated Christmas e-card with falling snow](https://yorben.me/guides/free-christmas-ecard/)
 - [A free “Merry Christmas” screen for a classroom or office TV](https://yorben.me/guides/merry-christmas-screensaver/)
+- The Christmas card and the Christmas screen in other languages: [kerstkaart](https://yorben.me/guides/gratis-kerstkaart-sturen/) · [Weihnachtskarte](https://yorben.me/guides/kostenlose-weihnachtskarte/) · [carte de Noël](https://yorben.me/guides/carte-de-noel-gratuite/) · [tarjeta de Navidad](https://yorben.me/guides/tarjeta-navidad-gratis/) · [kerstscherm](https://yorben.me/guides/kerstscherm-digibord/) · [Weihnachtsbildschirm](https://yorben.me/guides/weihnachtsbildschirm/) · [écran de Noël](https://yorben.me/guides/ecran-de-noel/) · [pantalla de Navidad](https://yorben.me/guides/pantalla-navidad/)
 
 ---
 
