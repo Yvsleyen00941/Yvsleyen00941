@@ -17,7 +17,7 @@
 | **[Needle](https://github.com/Yvsleyen00941/Needle)** | macOS 26+ | What's playing, in the empty corner beside the Dock: the cover, with the title in its colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/needle` |
 | **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)** | macOS · iPadOS · iOS | Unified modular heads-up display consolidating Calendar, Music, Notion, and Mail into a single productivity hub. | Swift · SwiftUI · AppKit | `brew install --cask Yvsleyen00941/tap/cockpit` |
 | **[Rime](https://github.com/Yvsleyen00941/Rime)** | macOS 27+ | Distraction-free PDF reader where everything outside the active page freezes into frosted ice. | AppKit · PDFKit · Core Image | `brew install --cask Yvsleyen00941/tap/rime` |
-| **[Waybill](https://github.com/Yvsleyen00941/Waybill)** | iPadOS · iOS | Tactile 3D logistics idle diorama game featuring real-time physics dispatch and procedural routing. | RealityKit · SwiftUI · ARKit | Clone & Build |
+| **[Waybill](https://github.com/Yvsleyen00941/Waybill)** | iPadOS 17+ | Logistics idle game in toy-scale 3D: grow one loading bay into trucks, ships, trains and rockets. | RealityKit · SwiftUI · Metal | Clone & Build |
 
 ---
 
@@ -29,6 +29,19 @@
 ---
 
 ### 📚 Short Guides
+
+**Compared**
+
+- [The best snow apps for Mac](https://yorben.me/guides/best-snow-apps-mac/) · [for Windows 11 and 10](https://yorben.me/guides/best-snow-apps-windows-11/) · [in het Nederlands](https://yorben.me/guides/beste-sneeuw-apps/)
+- [The best free website blockers for students](https://yorben.me/guides/best-website-blockers-students/) · [in het Nederlands](https://yorben.me/guides/beste-websiteblokkers-studenten/)
+- [11 free Mac apps for students](https://yorben.me/guides/free-mac-apps-students/) · [in het Nederlands](https://yorben.me/guides/gratis-mac-apps-studenten/)
+- [Free HazeOver alternatives for Mac](https://yorben.me/guides/hazeover-alternatives/)
+- [The best now playing apps for Mac](https://yorben.me/guides/best-now-playing-apps-mac/)
+- [The best free stock ticker apps for Mac](https://yorben.me/guides/best-stock-ticker-apps-mac/)
+- [The best free PDF readers for Mac](https://yorben.me/guides/best-free-pdf-readers-mac/)
+- [A free daily dashboard for Windows](https://yorben.me/guides/windows-daily-dashboard/)
+
+**How to**
 
 - [How to dim or hide background windows on a Mac](https://yorben.me/guides/dim-background-windows-mac/)
 - [How to get a stock ticker on your Mac desktop](https://yorben.me/guides/stock-ticker-mac-desktop/)
