@@ -15,7 +15,7 @@
 | **[Veil](https://github.com/Yvsleyen00941/Veil)** | macOS 26+ | Focus app: the whole screen freezes over, except the one or two apps you're working in. | Swift · AppKit · SwiftUI · Core Image | `brew install --cask Yvsleyen00941/tap/veil` |
 | **[Tape](https://github.com/Yvsleyen00941/Tape)** | macOS 26+ | Stock ticker in the empty corner beside the Dock: one listing at a time, in its logo's colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/tape` |
 | **[Needle](https://github.com/Yvsleyen00941/Needle)** | macOS 26+ | What's playing, in the empty corner beside the Dock: the cover, with the title in its colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/needle` |
-| **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)** | macOS · iPadOS · iOS | Unified modular heads-up display consolidating Calendar, Music, Notion, and Mail into a single productivity hub. | Swift · SwiftUI · AppKit | `brew install --cask Yvsleyen00941/tap/cockpit` |
+| **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)** | macOS 26+ · Windows | Your whole day in one window: calendar, Notion tasks, the mail that needs a reply, music and portfolio around a day dial. | SwiftUI · Avalonia | `brew install --cask Yvsleyen00941/tap/cockpit` |
 | **[Rime](https://github.com/Yvsleyen00941/Rime)** | macOS 27+ | Distraction-free PDF reader where everything outside the active page freezes into frosted ice. | AppKit · PDFKit · Core Image | `brew install --cask Yvsleyen00941/tap/rime` |
 | **[Waybill](https://github.com/Yvsleyen00941/Waybill)** | iPadOS 17+ | Logistics idle game in toy-scale 3D: grow one loading bay into trucks, ships, trains and rockets. | RealityKit · SwiftUI · Metal | Clone & Build |
 
@@ -23,7 +23,7 @@
 
 ### 📖 Technical Articles & Case Studies
 
-- 🖥️ **[Building Cockpit: A Zero-Cloud macOS & iPad Productivity HUD](https://yorben.me/articles/building-cockpit-macos-hud.html)** — Peer-to-peer `Network.framework` sockets, menu-bar daemons, and SwiftUI architecture.
+- 🖥️ **[Building Control Center: an iPad control surface with a Mac helper](https://yorben.me/articles/building-cockpit-macos-hud.html)** — Peer-to-peer `Network.framework` sockets, menu-bar daemons, and SwiftUI architecture.
 - 🚂 **[Simulating 3D Logistics Dioramas on iPadOS with RealityKit](https://yorben.me/articles/simulating-3d-logistics-dioramas-realitykit.html)** — Procedural logistics simulation, Metal rendering, and mathematical progression modeling.
 
 ---
