@@ -3,6 +3,10 @@
 **Independent Software & Apple Platform Developer**  
 🌐 **Portfolio Website:** [yorben.me](https://yorben.me)
 
+[![The world's volume, live](https://world-volume.yorben.workers.dev/badge.svg)](https://yorben.me/volume/)
+
+<sub>One volume slider for the whole world, live. Click it and change it for everybody.</sub>
+
 ---
 
 ### 🚀 Featured Public Systems & Apps
@@ -12,6 +16,7 @@
 | **[Frostline](https://github.com/Yvsleyen00941/Frostline)** | macOS · Windows | Snow piles up on your windows, and a little red plow comes by to clear it. | Electron · WebGL2 · koffi | `brew install --cask Yvsleyen00941/tap/frostline` |
 | **[Hup](https://github.com/Yvsleyen00941/Hup)** | macOS · Windows | Study buddy: open TikTok or Shorts while you study and a little guy smashes the tab shut. | Electron · koffi | `brew install --cask Yvsleyen00941/tap/hup` |
 | **[Snow for websites](https://github.com/Yvsleyen00941/frostline-snow)** | Any website | Frostline's snow on your site: it piles up on headings and buttons, and a tiny plow clears it. | Vanilla JS · Canvas 2D | One `<script>` tag: [yorben.me/snow](https://yorben.me/snow/) |
+| **[The World's Volume](https://yorben.me/volume/)** | Your browser | One volume slider, shared live by everybody on earth. With a live badge for your own README. | Canvas 2D · Cloudflare Durable Objects | [code](https://github.com/Yvsleyen00941/world-volume) |
 | **[Snowfield](https://yorben.me/snowfield/)** | Your browser | One real map of the world under snow, that everybody draws on together, live. | WebGL2 · Cloudflare Durable Objects | [yorben.me/snowfield](https://yorben.me/snowfield/) |
 | **[Fireworks Wish](https://yorben.me/new-year/)** | Your browser | Type a name and fireworks write it in the sky. Send the link; they light the fuse. | JavaScript · Canvas 2D | [code](https://github.com/Yvsleyen00941/fireworks-wish) |
 | **[Selkie](https://github.com/Yvsleyen00941/Selkie)** | macOS 26+ | Your trackpad's edges as sliders: hold right ⌘ and slide, and volume rises like a tide, brightness like the sun. | Swift · AppKit · SwiftUI | `brew install --cask Yvsleyen00941/tap/selkie` |
