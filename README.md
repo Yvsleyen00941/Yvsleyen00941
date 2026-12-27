@@ -15,6 +15,7 @@
 | **[Snowfield](https://yorben.me/snowfield/)** | Your browser | One real map of the world under snow, that everybody draws on together, live. | WebGL2 · Cloudflare Durable Objects | [yorben.me/snowfield](https://yorben.me/snowfield/) |
 | **[Fireworks Wish](https://yorben.me/new-year/)** | Your browser | Type a name and fireworks write it in the sky. Send the link; they light the fuse. | JavaScript · Canvas 2D | [code](https://github.com/Yvsleyen00941/fireworks-wish) |
 | **[Selkie](https://github.com/Yvsleyen00941/Selkie)** | macOS 26+ | Your trackpad's edges as sliders: hold right ⌘ and slide, and volume rises like a tide, brightness like the sun. | Swift · AppKit · SwiftUI | `brew install --cask Yvsleyen00941/tap/selkie` |
+| **[SelkieSliders](https://github.com/Yvsleyen00941/SelkieSliders)** | macOS · iOS · visionOS | Selkie's two sliders for your own SwiftUI app: volume as a tide, brightness as the sun. | Swift package · SwiftUI | Swift Package Manager |
 | **[Veil](https://github.com/Yvsleyen00941/Veil)** | macOS 26+ | Focus app: the whole screen freezes over, except the one or two apps you're working in. | Swift · AppKit · SwiftUI · Core Image | `brew install --cask Yvsleyen00941/tap/veil` |
 | **[Tape](https://github.com/Yvsleyen00941/Tape)** | macOS 26+ | Stock ticker in the empty corner beside the Dock: one listing at a time, in its logo's colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/tape` |
 | **[Needle](https://github.com/Yvsleyen00941/Needle)** | macOS 26+ | What's playing, in the empty corner beside the Dock: the cover, with the title in its colour. | Swift · AppKit · Core Animation | `brew install --cask Yvsleyen00941/tap/needle` |
@@ -26,6 +27,7 @@
 
 ### 📖 Technical Articles & Case Studies
 
+- 👆 **[Reading every finger on a Mac's trackpad, without asking for permission](https://yorben.me/articles/reading-fingers-mac-trackpad.html)** — The private MultitouchSupport framework in Swift, telling right ⌘ from left, and one struct that decides what a finger means.
 - 🖥️ **[Building Control Center: an iPad control surface with a Mac helper](https://yorben.me/articles/building-cockpit-macos-hud.html)** — Peer-to-peer `Network.framework` sockets, menu-bar daemons, and SwiftUI architecture.
 - 🚂 **[Simulating 3D Logistics Dioramas on iPadOS with RealityKit](https://yorben.me/articles/simulating-3d-logistics-dioramas-realitykit.html)** — Procedural logistics simulation, Metal rendering, and mathematical progression modeling.
 
