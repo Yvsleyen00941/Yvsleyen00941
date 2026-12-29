@@ -1,7 +1,8 @@
 # Hi, I'm Yorben 👋
 
 **Independent Software & Apple Platform Developer**  
-🌐 **Portfolio Website:** [yorben.me](https://yorben.me)
+🌐 **Portfolio Website:** [yorben.me](https://yorben.me)  
+❄️ **Right now:** racing to [4,000 downloads before 2027](https://yorben.me/4000/), one flake per download, live
 
 [![The world's volume, live](https://world-volume.yorben.workers.dev/badge.svg)](https://yorben.me/volume/)
 
