@@ -15,6 +15,7 @@
 | Project | Platform | Description | Architecture | Install |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Frostline](https://github.com/Yvsleyen00941/Frostline)** | macOS · Windows | Snow piles up on your windows, and a little red plow comes by to clear it. | Electron · WebGL2 · koffi | `brew install --cask Yvsleyen00941/tap/frostline` |
+| **[Ember](https://github.com/Yvsleyen00941/Ember)** | macOS 14+ · Windows | See which app is making your computer hot, or filling its memory: a short swell of light on that app's own window. | Swift · Metal · C# · WPF | `brew install --cask Yvsleyen00941/tap/ember` |
 | **[Hup](https://github.com/Yvsleyen00941/Hup)** | macOS · Windows | Study buddy: open TikTok or Shorts while you study and a little guy smashes the tab shut. | Electron · koffi | `brew install --cask Yvsleyen00941/tap/hup` |
 | **[Snow for websites](https://github.com/Yvsleyen00941/frostline-snow)** | Any website | Frostline's snow on your site: it piles up on headings and buttons, and a tiny plow clears it. | Vanilla JS · Canvas 2D | One `<script>` tag: [yorben.me/snow](https://yorben.me/snow/) |
 | **[The World's Volume](https://yorben.me/volume/)** | Your browser | One volume slider, shared live by everybody on earth. With a live badge for your own README. | Canvas 2D · Cloudflare Durable Objects | [code](https://github.com/Yvsleyen00941/world-volume) |
